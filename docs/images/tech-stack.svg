@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482 26" width="482" height="26" role="img" aria-labelledby="title">
+  <title id="title">Node.js 24 · NestJS 11 · Next.js 16 · Prisma 7 · pnpm 10</title>
+  <defs>
+    <rect id="badge" width="90" height="26" rx="6" fill="#23324a"/>
+    <path id="version" d="M60 0h24a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H60Z"/>
+  </defs>
+  <g font-family="Verdana, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="white">
+    <g>
+      <use href="#badge"/>
+      <use href="#version" fill="#327544"/>
+      <text x="30" y="17">Node.js</text>
+      <text x="75" y="17">24</text>
+    </g>
+    <g transform="translate(98)">
+      <use href="#badge"/>
+      <use href="#version" fill="#c32049"/>
+      <text x="30" y="17">NestJS</text>
+      <text x="75" y="17">11</text>
+    </g>
+    <g transform="translate(196)">
+      <use href="#badge"/>
+      <use href="#version" fill="#0b1224"/>
+      <text x="30" y="17">Next.js</text>
+      <text x="75" y="17">16</text>
+    </g>
+    <g transform="translate(294)">
+      <use href="#badge"/>
+      <use href="#version" fill="#0f766e"/>
+      <text x="30" y="17">Prisma</text>
+      <text x="75" y="17">7</text>
+    </g>
+    <g transform="translate(392)">
+      <use href="#badge"/>
+      <use href="#version" fill="#ac500c"/>
+      <text x="30" y="17">pnpm</text>
+      <text x="75" y="17">10</text>
+    </g>
+  </g>
+</svg>

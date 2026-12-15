@@ -7,8 +7,13 @@ dist/
 build/
 .next/
 out/
+*.tsbuildinfo
+.cache/
+.eslintcache
+.prettier-cache
 
 # Runtime data
+uploads/
 pids/
 *.pid
 *.seed
@@ -20,15 +25,13 @@ coverage/
 
 # Test
 .nyc_output/
+.vitest/
 
-# Environment
+# Environment (keep shared templates)
 .env
-.env.deploy
-.env.local
-.env.*.local
-# 本地环境配置（含连接串/密钥，不进版本库；新人从 .env.example 复制）
-.env.development
-.env.production
+.env.*
+!.env.example
+!.env.*.example
 
 # IDE
 .vscode/
@@ -44,7 +47,12 @@ coverage/
 .DS_Store
 Thumbs.db
 
-# Debug
+# Runtime and debug logs (keep source directories named log or logs)
+/logs/
+/apps/*/logs/
+*.log
+*.log.[0-9]*
+*.log.gz
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
@@ -64,11 +72,10 @@ docker/certs/*
 
 # Deploy packages
 deploy_*.tar.gz
+zhuostack-*-pm2-*.tar.gz
+/release/SHA256SUMS
+/offline-images.tar
+/offline-images.tar.gz
 .deploy-temp/
 .deploy-*/
 .test-*/
-apps/web/tsconfig.tsbuildinfo
-
-# Upload files
-uploads/
-apps/api/uploads/
